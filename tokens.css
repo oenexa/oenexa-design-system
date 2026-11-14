@@ -1,0 +1,29 @@
+/* Authoritative OENEXA Design Tokens (@oenexa/design-tokens v1) */
+:root {
+  --ox-bg-canvas: #0b0e14;
+  --ox-bg-surface: #151922;
+  --ox-bg-elevated: #1f2533;
+  --ox-border-subtle: #232b3b;
+  --ox-text-primary: #f0f3f6;
+  --ox-text-secondary: #8c9ba8;
+  --ox-text-muted: #5a6878;
+  --ox-accent-primary: #f0b90b;
+  --ox-accent-cyan: #00e5ff;
+  --ox-accent-positive: #10b981;
+  --ox-accent-warning: #f59e0b;
+  --ox-accent-danger: #ef4444;
+  --ox-font-sans: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  --ox-font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+}
+
+html.light,
+body.light,
+[data-theme='light'] {
+  --ox-bg-canvas: #f4f6fa;
+  --ox-bg-surface: #ffffff;
+  --ox-bg-elevated: #eaedf2;
+  --ox-border-subtle: #dbe0e8;
+  --ox-text-primary: #0f1419;
+  --ox-text-secondary: #4b5866;
+  --ox-text-muted: #788696;
+}
